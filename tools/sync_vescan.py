@@ -7,7 +7,7 @@
 3. writes the two requirement files read by VeScan.ensureVescanField, from the release's dependency tree:
    - VeScan/Resources/requirements.txt: vescan-field and every dependency pinned to a git URL or an archive
      (rankfield, thalweg, labelfield, ...), as GitHub archives, installed with --no-deps: no git is needed and
-     pip never compares two URLs of the same package (thalweg asks rankfield from git, vescan-field as a zip);
+     pip never compares two URLs of the same package (each package has one archive);
    - VeScan/Resources/requirements-deps.txt: their PyPI dependencies (extras included), installed normally,
      without the packages that are Slicer's own (numpy, scipy, vtk, SimpleITK);
    the tree is walked through each archive's pyproject.toml;
@@ -41,7 +41,7 @@ ARCHIVES_HEADER = """\
 # Installed by VeScan.ensureVescanField with --no-deps (then requirements-deps.txt); written by
 # tools/sync_vescan.py from vescan-field {version}'s dependency tree, do not edit by hand.
 # GitHub archives instead of git+https: no git is needed on the user's machine, and pip never compares
-# two URLs of the same package (thalweg asks rankfield from git, vescan-field as an archive).
+# two URLs of the same package (each package has one archive).
 """
 DEPS_HEADER = """\
 # PyPI dependencies of requirements.txt (installed with Slicer's numpy pinned); written by

@@ -1,8 +1,8 @@
 # Installed by VeScan.ensureVescanField with --no-deps (then requirements-deps.txt); written by
-# tools/sync_vescan.py from vescan-field 1.1.3's dependency tree, do not edit by hand.
+# tools/sync_vescan.py from vescan-field 1.1.4's dependency tree, do not edit by hand.
 # GitHub archives instead of git+https: no git is needed on the user's machine, and pip never compares
-# two URLs of the same package (thalweg asks rankfield from git, vescan-field as an archive).
+# two URLs of the same package (each package has one archive).
 labelfield @ https://github.com/mhalle/labelfield/archive/refs/tags/v0.1.3.zip
 rankfield @ https://github.com/mhalle/rankfield/archive/refs/tags/v0.3.10.zip
-thalweg @ https://github.com/edoardoedr/thalweg/archive/e99659ee2cdb7d2f5603a78faa4f181d7f6df886.zip
-vescan-field @ https://github.com/edoardoedr/VeScan-field/archive/refs/tags/v1.1.3.zip
+thalweg @ https://github.com/mhalle/thalweg/archive/40d3fab659fe9bf0db4a47006b12c67451e74a23.zip
+vescan-field @ https://github.com/edoardoedr/VeScan-field/archive/refs/tags/v1.1.4.zip
